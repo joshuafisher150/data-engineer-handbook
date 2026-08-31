@@ -1,0 +1,821 @@
+{
+ "1": 40,
+ "10": [
+  [
+   "EcZachly",
+   43812
+  ],
+  [
+   "ILLICIT 117",
+   19376
+  ],
+  [
+   "JakeWilson801",
+   15475
+  ],
+  [
+   "Stormbane321",
+   13238
+  ],
+  [
+   "Ash All Mighty",
+   12857
+  ]
+ ],
+ "2": [
+  "match_id",
+  "mapid",
+  "is_team_game",
+  "playlist_id",
+  "game_variant_id",
+  "is_match_over",
+  "completion_date",
+  "match_duration",
+  "game_mode",
+  "map_variant_id"
+ ],
+ "3": 58,
+ "4": [
+  [
+   "Buzzer Beater",
+   "Breakout"
+  ],
+  [
+   "Vanquisher",
+   "Breakout"
+  ],
+  [
+   "Spartan Charge",
+   "Style"
+  ],
+  [
+   "Ghost Assist",
+   "Vehicles"
+  ],
+  [
+   "Grunt Kill",
+   "Warzone"
+  ],
+  [
+   "Bifecta",
+   "Breakout"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Base Defense",
+   "Warzone"
+  ],
+  [
+   "Killing Spree",
+   "KillingSpree"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Extinction",
+   "Breakout"
+  ],
+  [
+   "Hard Target",
+   "Style"
+  ],
+  [
+   "Quickdraw",
+   "Style"
+  ],
+  [
+   "Capture Spree",
+   "Strongholds"
+  ],
+  [
+   "Big Gun Runner",
+   "WeaponProficiency"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Fastball",
+   "Style"
+  ],
+  [
+   "Shotgun Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Snipunch",
+   "WeaponProficiency"
+  ],
+  [
+   "Beat Down",
+   "Style"
+  ],
+  [
+   "Distraction",
+   "Style"
+  ],
+  [
+   "Perfection",
+   "KillingSpree"
+  ],
+  [
+   "Sword Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Wingman",
+   "Style"
+  ],
+  [
+   "Headshot",
+   "WeaponProficiency"
+  ],
+  [
+   "Scattershot Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Ball Runner",
+   "Ball"
+  ],
+  [
+   "Skyjack",
+   "Vehicles"
+  ],
+  [
+   "Kill",
+   "MultiKill"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Ghost Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Extermination",
+   "MultiKill"
+  ],
+  [
+   "Hail Mary",
+   "Style"
+  ],
+  [
+   "Stealth Capture",
+   "CaptureTheFlag"
+  ],
+  [
+   "Wraith Assist",
+   "Vehicles"
+  ],
+  [
+   "Flag Capture Assist",
+   "CaptureTheFlag"
+  ],
+  [
+   "Carrier Kill",
+   "CaptureTheFlag"
+  ],
+  [
+   "Melee Kill",
+   "Style"
+  ],
+  [
+   "Unfriggenbelievable",
+   "KillingSpree"
+  ],
+  [
+   "Sniper Headshot",
+   "WeaponProficiency"
+  ],
+  [
+   "Running Riot",
+   "KillingSpree"
+  ],
+  [
+   "Big Game Hunter",
+   "Style"
+  ],
+  [
+   "Banshee Assist",
+   "Vehicles"
+  ],
+  [
+   "Gun Punch",
+   "Style"
+  ],
+  [
+   "SAW Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Flag Driver",
+   "CaptureTheFlag"
+  ],
+  [
+   "Legendary Takedown",
+   "Warzone"
+  ],
+  [
+   "Stronghold Defense",
+   "Strongholds"
+  ],
+  [
+   "First Strike",
+   "Style"
+  ],
+  [
+   "Airsassination",
+   "Style"
+  ],
+  [
+   "Warthog Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Mantis Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Goal",
+   "Ball"
+  ],
+  [
+   "Game Saver",
+   "Style"
+  ],
+  [
+   "Warthog Assist",
+   "Vehicles"
+  ],
+  [
+   "Superfecta",
+   "Breakout"
+  ],
+  [
+   "Busted",
+   "Vehicles"
+  ],
+  [
+   "Caster Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Wraith Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Trifecta",
+   "Breakout"
+  ],
+  [
+   "Bodyguard",
+   "Style"
+  ],
+  [
+   "Carrier Protected",
+   "CaptureTheFlag"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Knight Kill",
+   "Warzone"
+  ],
+  [
+   "Marine Kill",
+   "Warzone"
+  ],
+  [
+   "Railgun Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Snapshot",
+   "WeaponProficiency"
+  ],
+  [
+   "Rampage",
+   "KillingSpree"
+  ],
+  [
+   "Marine Assist",
+   "Warzone"
+  ],
+  [
+   "Last Shot",
+   "Style"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Scorpion Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Binary Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Supercombine",
+   "WeaponProficiency"
+  ],
+  [
+   "Killamanjaro",
+   "MultiKill"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Road Trip",
+   "Vehicles"
+  ],
+  [
+   "Close Call",
+   "Style"
+  ],
+  [
+   "Killtrocity",
+   "MultiKill"
+  ],
+  [
+   "Core Defense",
+   "Warzone"
+  ],
+  [
+   "BXR",
+   "Style"
+  ],
+  [
+   "Soldier Assist",
+   "Warzone"
+  ],
+  [
+   "Banshee Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Stuck",
+   "Style"
+  ],
+  [
+   "Showstopper",
+   "Style"
+  ],
+  [
+   "Boss Takedown",
+   "Warzone"
+  ],
+  [
+   "Stronghold Captured",
+   "Strongholds"
+  ],
+  [
+   "Overkill",
+   "MultiKill"
+  ],
+  [
+   "Cliffhanger",
+   "Style"
+  ],
+  [
+   "Blind Side",
+   "Breakout"
+  ],
+  [
+   "Flag Joust",
+   "CaptureTheFlag"
+  ],
+  [
+   "First Touch",
+   "Ball"
+  ],
+  [
+   "Hydra Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Sayonara",
+   "Style"
+  ],
+  [
+   "Base Capture",
+   "Warzone"
+  ],
+  [
+   "Immortal",
+   "Breakout"
+  ],
+  [
+   "Flagsassination",
+   "CaptureTheFlag"
+  ],
+  [
+   "Bulltrue",
+   "Style"
+  ],
+  [
+   "Mantis Assist",
+   "Vehicles"
+  ],
+  [
+   "Goal Defense",
+   "Ball"
+  ],
+  [
+   "Pounder",
+   "Style"
+  ],
+  [
+   "Triple Double",
+   "Style"
+  ],
+  [
+   "Double Kill",
+   "MultiKill"
+  ],
+  [
+   "Hijack",
+   "Vehicles"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Ball Kill",
+   "Ball"
+  ],
+  [
+   "Cluster Luck",
+   "Style"
+  ],
+  [
+   "Elite Assist",
+   "Warzone"
+  ],
+  [
+   "Mongoose Assist",
+   "Vehicles"
+  ],
+  [
+   "Beam Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Buckle Up",
+   "Vehicles"
+  ],
+  [
+   "Splatter",
+   "Vehicles"
+  ],
+  [
+   "Watcher Kill",
+   "Warzone"
+  ],
+  [
+   "Rocket Mary",
+   "WeaponProficiency"
+  ],
+  [
+   "Total Control",
+   "Strongholds"
+  ],
+  [
+   "Clutch Kill",
+   "Style"
+  ],
+  [
+   "Phaeton Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Killionaire",
+   "MultiKill"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Ball Champion",
+   "Ball"
+  ],
+  [
+   "Pounder Assist",
+   "Style"
+  ],
+  [
+   "Power Player",
+   "WeaponProficiency"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Sniper Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Protector",
+   "Style"
+  ],
+  [
+   "Grenade Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Starkiller",
+   "Style"
+  ],
+  [
+   "Untouchable",
+   "KillingSpree"
+  ],
+  [
+   "Killing Frenzy",
+   "KillingSpree"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Retribution",
+   "Style"
+  ],
+  [
+   "Mythic Takedown",
+   "Warzone"
+  ],
+  [
+   "Nadeshot",
+   "Style"
+  ],
+  [
+   "Hat Trick",
+   "WeaponProficiency"
+  ],
+  [
+   "Ball Carrier Protected",
+   "Ball"
+  ],
+  [
+   "Flag Kill",
+   "CaptureTheFlag"
+  ],
+  [
+   "EMP Assist",
+   "Style"
+  ],
+  [
+   "Flag Champion",
+   "CaptureTheFlag"
+  ],
+  [
+   "Mongoose Destroyed",
+   "Vehicles"
+  ],
+  [
+   "Flag Capture",
+   "CaptureTheFlag"
+  ],
+  [
+   "Knight Assist",
+   "Warzone"
+  ],
+  [
+   "Phaeton Assist",
+   "Vehicles"
+  ],
+  [
+   "Fast Break",
+   "Breakout"
+  ],
+  [
+   "Splaser Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Rocket Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Alley-Oop",
+   "Style"
+  ],
+  [
+   "Killpocalypse",
+   "MultiKill"
+  ],
+  [
+   "Longshot",
+   "WeaponProficiency"
+  ],
+  [
+   "Incineration Kill",
+   "WeaponProficiency"
+  ],
+  [
+   "Capture Assist",
+   "Strongholds"
+  ],
+  [
+   "Jackal Kill",
+   "Warzone"
+  ],
+  [
+   "Wheelman",
+   "Vehicles"
+  ],
+  [
+   "Triple Threat",
+   "Breakout"
+  ],
+  [
+   "Airborne Snapshot!",
+   "WeaponProficiency"
+  ],
+  [
+   "Scorpion Assist",
+   "Vehicles"
+  ],
+  [
+   "Inconceivable",
+   "KillingSpree"
+  ],
+  [
+   "Ground Pound",
+   "Style"
+  ],
+  [
+   "From the Grave",
+   "Style"
+  ],
+  [
+   "Combat Evolved",
+   "Style"
+  ],
+  [
+   "Assist",
+   "Style"
+  ],
+  [
+   "Pineapple Express",
+   "Vehicles"
+  ],
+  [
+   "Triple Kill",
+   "MultiKill"
+  ],
+  [
+   "Reversal",
+   "Style"
+  ],
+  [
+   "Invincible",
+   "KillingSpree"
+  ],
+  [
+   "Killtacular",
+   "MultiKill"
+  ],
+  [
+   "Soldier Kill",
+   "Warzone"
+  ],
+  [
+   "Crawler Kill",
+   "Warzone"
+  ],
+  [
+   "Flag Runner",
+   "CaptureTheFlag"
+  ],
+  [
+   "Flag Defense",
+   "CaptureTheFlag"
+  ],
+  [
+   "Brawler",
+   "Style"
+  ],
+  [
+   "Top Gun",
+   "Style"
+  ],
+  [
+   "Elite Kill",
+   "Warzone"
+  ],
+  [
+   "Stopped Short",
+   "CaptureTheFlag"
+  ],
+  [
+   "Killtastrophe",
+   "MultiKill"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Team Takedown",
+   "Style"
+  ],
+  [
+   "Ball Carrier Kill",
+   "Ball"
+  ],
+  [
+   "Noob Combo",
+   "Style"
+  ],
+  [
+   "Snipeltaneous!",
+   "WeaponProficiency"
+  ],
+  [
+   "Assassination",
+   "Style"
+  ],
+  [
+   "Perfect Kill",
+   "WeaponProficiency"
+  ]
+ ],
+ "5": {
+  "0504ca3c-de41-48f3-b9c8-3aab534d69e5": 31,
+  "0bcf2be1-3168-4e42-9fb5-3551d7dbce77": 564,
+  "0e39ead4-383b-4452-bbd4-babb7becd82e": 909,
+  "14bdff11-2742-486b-b26a-4255b137752f": 132,
+  "2323b76a-db98-4e03-aa37-e171cfbdd1a4": 3244,
+  "2e812e09-912f-458b-a659-4ccb84232c65": 65,
+  "355dc154-9809-4edb-8ed4-fff910c6ae9c": 316,
+  "4b12472e-2a06-4235-ba58-f376be6c1b39": 143,
+  "5728f612-3f20-4459-98bd-3478c79c4861": 498,
+  "7385b4a1-86bf-4aec-b9c2-411a6aa48633": 179,
+  "780cc101-005c-4fca-8ce7-6f36d7156ffe": 527,
+  "7b7e892c-d9b7-4b03-bef8-c6a071df28ef": 223,
+  "819eb188-1a1c-48b4-9af3-283d2447ff6f": 152,
+  "88b7de19-113c-4beb-af7f-8553aeda3f4c": 62,
+  "892189e9-d712-4bdb-afa7-1ccab43fbed4": 2159,
+  "b50c4dc2-6c86-4d79-aa8a-23a65da292c6": 1462,
+  "b5d5a242-ffa5-4d88-a229-5031916be036": 51,
+  "b617e24f-71aa-432b-a8a0-a9b417a3d47e": 166,
+  "bc0f8ad6-31e6-4a18-87d9-ad5a2dbc8212": 257,
+  "c98949ae-60a8-43dc-85d7-0feb0b92e719": 1984,
+  "d0766624-dbd7-4536-ba39-2d890a6143a9": 643,
+  "d21c8381-26f1-4d65-832a-ef9fa0854eb5": 62,
+  "ddfb6af3-2a64-4ecd-8eda-c1ce4413b676": 14,
+  "f0c9ef9a-48bd-4b24-9db3-2c76b4e23450": 127,
+  "f27a65eb-2d11-4965-aa9c-daa088fa5c9c": 701,
+  "f72e0ef0-7c4a-4307-af78-8e38dac3fdba": 9350,
+  "fe2ad4e1-3def-46a9-a18e-9ab685aa66d4": 4
+ },
+ "6": 8.9,
+ "7": 8587,
+ "8": [
+  [
+   "Breakout Arena",
+   8587
+  ],
+  [
+   "Empire",
+   1489
+  ],
+  [
+   "Alpine",
+   1461
+  ],
+  [
+   "The Rig",
+   1088
+  ],
+  [
+   "Glacier",
+   1052
+  ]
+ ],
+ "9": [
+  "Breakout Arena",
+  6744
+ ]
+}

@@ -7,6 +7,8 @@ This will be four weeks of curricula
   - Homework (coming soon)
 - Python
   - Homework (coming soon)
+  - Warm-up exercises are [here](python-warmup/README.md) -- ten plain-Python
+    exercises on the same dataset the Spark module uses later
 - Data Modeling 
   - Homework (coming soon)
 - Data Pipelines
