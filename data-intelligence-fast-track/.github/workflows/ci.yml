@@ -1,0 +1,39 @@
+# CI is itself a job-relevant skill -- the req names SDLC and source control explicitly,
+# and "my repo runs tests on every push" is a concrete thing to point at.
+#
+# Note what this DOESN'T run: the weeks/ exercise tests. Those are meant to fail until
+# you fill in the stubs, so having CI red for nine weeks would be noise. CI checks the
+# shared package and the reference solutions.
+
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas pyarrow pytest ruff
+          pip install -e .
+
+      - name: Lint
+        run: ruff check src tests solutions
+
+      - name: Test the shared package
+        run: pytest tests -v
+
+      - name: Verify the reference solutions satisfy the week specs
+        run: python tests/check_solutions.py
